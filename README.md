@@ -62,7 +62,7 @@
 
 ## 🌍 Global Rank
 
-🏅 **1,996,019**
+🏅 **1,996,838**
 
 
 ---
@@ -138,7 +138,7 @@ Z Algorithm                         █                 1 ( 1.2%)
 
 🕒 **Last Updated**
 
-21 Dec 2026 • 03:04 UTC
+22 Dec 2026 • 04:50 UTC
 
 <!-- LEETCODE_STATS_END -->
 
